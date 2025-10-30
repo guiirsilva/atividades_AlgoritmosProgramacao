@@ -1,2 +1,2 @@
 # atividades_AlgoritmosProgramacao
-Repositório para atividades independentes da matéria
+Repositório para atividades da matéria que são independentes entre si
